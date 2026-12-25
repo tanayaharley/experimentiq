@@ -1,0 +1,117 @@
+{
+  "false_positive_rate": {
+    "rate": {
+      "observed": 0.0494,
+      "target": 0.05,
+      "runs": 10000,
+      "ok": true
+    },
+    "rare_rate": {
+      "observed": 0.0492,
+      "target": 0.05,
+      "runs": 10000,
+      "ok": true
+    },
+    "skewed_spend": {
+      "observed": 0.0513,
+      "target": 0.05,
+      "runs": 10000,
+      "ok": true
+    },
+    "cuped": {
+      "observed": 0.0474,
+      "target": 0.05,
+      "runs": 10000,
+      "ok": true
+    }
+  },
+  "interval_coverage": {
+    "rate_difference": {
+      "observed": 0.9518,
+      "target": 0.95,
+      "runs": 10000,
+      "ok": true
+    },
+    "rare_rate_difference": {
+      "observed": 0.9508,
+      "target": 0.95,
+      "runs": 10000,
+      "ok": true
+    },
+    "skewed_spend_difference": {
+      "observed": 0.9543,
+      "target": 0.95,
+      "runs": 10000,
+      "ok": true
+    },
+    "cuped_difference": {
+      "observed": 0.9471,
+      "target": 0.95,
+      "runs": 10000,
+      "ok": true
+    },
+    "rate_lift": {
+      "observed": 0.9461,
+      "target": 0.95,
+      "runs": 10000,
+      "ok": true
+    },
+    "spend_lift": {
+      "observed": 0.9465,
+      "target": 0.95,
+      "runs": 10000,
+      "ok": true
+    }
+  },
+  "power_at_planned_size": {
+    "rate": {
+      "observed": 0.8053,
+      "target": 0.8,
+      "runs": 10000,
+      "ok": true
+    },
+    "mean_with_cuped": {
+      "observed": 0.8063,
+      "target": 0.8,
+      "runs": 10000,
+      "ok": true
+    }
+  },
+  "planned_sizes": {
+    "rate": 14749,
+    "mean": 1570,
+    "mean_with_cuped": 1005
+  },
+  "cuped_variance_reduction": {
+    "observed": 0.36,
+    "theory": 0.36
+  },
+  "peeking_false_positive_rate": {
+    "1_looks": 0.0432,
+    "5_looks": 0.139,
+    "14_looks": 0.218
+  },
+  "four_tests_any_false_positive": {
+    "unadjusted": 0.1853,
+    "holm": 0.0515
+  },
+  "sample_ratio_false_alarms": {
+    "observed": 0.0017,
+    "target": 0.001,
+    "runs": 10000
+  },
+  "real_control_group_split": {
+    "welch_false_positives": {
+      "observed": 0.0476,
+      "target": 0.05,
+      "runs": 5000,
+      "ok": true
+    },
+    "cuped_false_positives": {
+      "observed": 0.0482,
+      "target": 0.05,
+      "runs": 5000,
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "analysis": {
+    "plan": {
+      "control": "No E-Mail",
+      "metrics": [
+        {
+          "column": "spend",
+          "role": "primary",
+          "higher_is_better": true
+        },
+        {
+          "column": "visit",
+          "role": "secondary",
+          "higher_is_better": true
+        },
+        {
+          "column": "conversion",
+          "role": "secondary",
+          "higher_is_better": true
+        }
+      ],
+      "variant_column": "variant",
+      "covariate": "history",
+      "balance_columns": [
+        "history",
+        "recency"
+      ],
+      "expected_shares": null,
+      "planned_n_per_group": null,
+      "minimum_worthwhile": 0.0,
+      "alpha": 0.05
+    },
+    "counts": {
+      "Mens E-Mail": 21307,
+      "No E-Mail": 21306,
+      "Womens E-Mail": 21387
+    },
+    "sample_ratio_p": 0.9036929575604196,
+    "balance": {
+      "history": {
+        "Mens E-Mail": 0.00761286832154239,
+        "Womens E-Mail": 0.006510722458553667
+      },
+      "recency": {
+        "Mens E-Mail": 0.006831532454259954,
+        "Womens E-Mail": 0.005180013205688683
+      }
+    },
+    "arms": [
+      {
+        "variant": "Mens E-Mail",
+        "decision": "Ship",
+        "reason": "It significantly improves 'spend', and the whole interval is above the smallest change worth acting on.",
+        "metrics": [
+          {
+            "metric": {
+              "column": "spend",
+              "role": "primary",
+              "higher_is_better": true
+            },
+            "effect": {
+              "control_mean": 0.653978151298797,
+              "treatment_mean": 1.4214277706119036,
+              "n_control": 21306,
+              "n_treatment": 21307,
+              "difference": 0.7674496193131066,
+              "ci_low": 0.48282397503295543,
+              "ci_high": 1.0520752635932578,
+              "p_value": 1.264785544674388e-07,
+              "lift": 1.1735095702952094,
+              "lift_low": 0.6246312399667515,
+              "lift_high": 1.907825318108216,
+              "effect_size": 0.051202729445584474,
+              "effect_size_name": "Cohen's d",
+              "test": "Welch t-test with CUPED",
+              "alpha": 0.05,
+              "variance_reduction": 0.00043395630532305773
+            },
+            "adjusted_p": 2.529571089348776e-07
+          },
+          {
+            "metric": {
+              "column": "visit",
+              "role": "secondary",
+              "higher_is_better": true
+            },
+            "effect": {
+              "control_mean": 0.10616727682343002,
+              "treatment_mean": 0.18275684047496127,
+              "n_control": 21306,
+              "n_treatment": 21307,
+              "difference": 0.07658956365153125,
+              "ci_low": 0.06995330808373154,
+              "ci_high": 0.08322674127411137,
+              "p_value": 5.685165482802319e-112,
+              "lift": 0.721404616781399,
+              "lift_low": 0.6403848884800001,
+              "lift_high": 0.806425964714953,
+              "effect_size": 0.2196667873316258,
+              "effect_size_name": "Cohen's h",
+              "test": "Two-proportion z-test",
+              "alpha": 0.05,
+              "variance_reduction": null
+            },
+            "adjusted_p": 2.2740661931209275e-111
+          },
+          {
+            "metric": {
+              "column": "conversion",
+              "role": "secondary",
+              "higher_is_better": true
+            },
+            "effect": {
+              "control_mean": 0.005726086548390125,
+              "treatment_mean": 0.01253109306800582,
+              "n_control": 21306,
+              "n_treatment": 21307,
+              "difference": 0.006805006519615695,
+              "ci_low": 0.005014344671481532,
+              "ci_high": 0.008640723396917826,
+              "p_value": 1.5232235005955425e-13,
+              "lift": 1.188421876286328,
+              "lift_low": 0.7679840780104206,
+              "lift_high": 1.708842442743053,
+              "effect_size": 0.07286834794699454,
+              "effect_size_name": "Cohen's h",
+              "test": "Two-proportion z-test",
+              "alpha": 0.05,
+              "variance_reduction": null
+            },
+            "adjusted_p": 3.046447001191085e-13
+          }
+        ]
+      },
+      {
+        "variant": "Womens E-Mail",
+        "decision": "Ship",
+        "reason": "It significantly improves 'spend', and the whole interval is above the smallest change worth acting on.",
+        "metrics": [
+          {
+            "metric": {
+              "column": "spend",
+              "role": "primary",
+              "higher_is_better": true
+            },
+            "effect": {
+              "control_mean": 0.6536443808270747,
+              "treatment_mean": 1.0763497836114624,
+              "n_control": 21306,
+              "n_treatment": 21387,
+              "difference": 0.42270540278438773,
+              "ci_low": 0.1672982719292631,
+              "ci_high": 0.6781125336395124,
+              "p_value": 0.0011800623113945195,
+              "lift": 0.6466901807516905,
+              "lift_low": 0.21572533623167356,
+              "lift_high": 1.2304285931796222,
+              "effect_size": 0.031383732018837686,
+              "effect_size_name": "Cohen's d",
+              "test": "Welch t-test with CUPED",
+              "alpha": 0.05,
+              "variance_reduction": 0.00037807002734291384
+            },
+            "adjusted_p": 0.0011800623113945195
+          },
+          {
+            "metric": {
+              "column": "visit",
+              "role": "secondary",
+              "higher_is_better": true
+            },
+            "effect": {
+              "control_mean": 0.10616727682343002,
+              "treatment_mean": 0.151400383410483,
+              "n_control": 21306,
+              "n_treatment": 21387,
+              "difference": 0.045233106587052985,
+              "ci_low": 0.03889409535998813,
+              "ci_high": 0.051574342962213596,
+              "p_value": 3.1824031593349214e-44,
+              "lift": 0.42605507026691014,
+              "lift_low": 0.3561712234724588,
+              "lift_high": 0.4995400493949953,
+              "effect_size": 0.13552740224400783,
+              "effect_size_name": "Cohen's h",
+              "test": "Two-proportion z-test",
+              "alpha": 0.05,
+              "variance_reduction": null
+            },
+            "adjusted_p": 9.547209478004765e-44
+          },
+          {
+            "metric": {
+              "column": "conversion",
+              "role": "secondary",
+              "higher_is_better": true
+            },
+            "effect": {
+              "control_mean": 0.005726086548390125,
+              "treatment_mean": 0.008837144059475383,
+              "n_control": 21306,
+              "n_treatment": 21387,
+              "difference": 0.003111057511085258,
+              "ci_low": 0.001501657131877008,
+              "ci_high": 0.004745471313672931,
+              "p_value": 0.00015710512910668448,
+              "lift": 0.5433130436982172,
+              "lift_low": 0.23010521952629714,
+              "lift_high": 0.9362694451180944,
+              "effect_size": 0.03680356738225027,
+              "effect_size_name": "Cohen's h",
+              "test": "Two-proportion z-test",
+              "alpha": 0.05,
+              "variance_reduction": null
+            },
+            "adjusted_p": 0.00015710512910668448
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "No guardrail metric, so possible side effects were not checked.",
+      "No planned sample size was given, so early stopping cannot be ruled out.",
+      "Several variants beat the control. That does not show which is best: compare them directly, ideally in a follow-up test."
+    ]
+  },
+  "primary_without_cuped": {
+    "Mens E-Mail": {
+      "control_mean": 0.6527893551112361,
+      "treatment_mean": 1.422616511005773,
+      "n_control": 21306,
+      "n_treatment": 21307,
+      "difference": 0.7698271558945368,
+      "ci_low": 0.4851397325684076,
+      "ci_high": 1.0545145792206658,
+      "p_value": 1.1638149682254823e-07,
+      "lift": 1.1792887703620063,
+      "lift_low": 0.6284471336957695,
+      "lift_high": 1.9164591507784379,
+      "effect_size": 0.05135020825217753,
+      "effect_size_name": "Cohen's d",
+      "test": "Welch t-test",
+      "alpha": 0.05,
+      "variance_reduction": null
+    },
+    "Womens E-Mail": {
+      "control_mean": 0.6527893551112361,
+      "treatment_mean": 1.0772015710478329,
+      "n_control": 21306,
+      "n_treatment": 21387,
+      "difference": 0.4244122159365967,
+      "ci_low": 0.16895678988377877,
+      "ci_high": 0.6798676419894147,
+      "p_value": 0.0011293971023632475,
+      "lift": 0.6501518638646862,
+      "lift_low": 0.2180414462370579,
+      "lift_high": 1.2355570758518684,
+      "effect_size": 0.03150448722617503,
+      "effect_size_name": "Cohen's d",
+      "test": "Welch t-test",
+      "alpha": 0.05,
+      "variance_reduction": null
+    }
+  },
+  "exploratory_womens_email_by_past_womens_purchase": {
+    "column": "womens",
+    "metric": "spend",
+    "variant": "Womens E-Mail",
+    "effects": {
+      "0": {
+        "control_mean": 0.7000679551065535,
+        "treatment_mean": 0.9691316824654997,
+        "n_control": 9638,
+        "n_treatment": 9622,
+        "difference": 0.26906372735894624,
+        "ci_low": -0.13265201465639254,
+        "ci_high": 0.670779469374285,
+        "p_value": 0.1892519781843777,
+        "lift": 0.3843394421874282,
+        "lift_low": -0.1452109453090631,
+        "lift_high": 1.241951602771405,
+        "effect_size": 0.01892333535397849,
+        "effect_size_name": "Cohen's d",
+        "test": "Welch t-test with CUPED",
+        "alpha": 0.05,
+        "variance_reduction": 0.0011300534615772406
+      },
+      "1": {
+        "control_mean": 0.617396168989224,
+        "treatment_mean": 1.1619567786004024,
+        "n_control": 11668,
+        "n_treatment": 11765,
+        "difference": 0.5445606096111784,
+        "ci_low": 0.2167202434504239,
+        "ci_high": 0.8724009757719329,
+        "p_value": 0.0011325156456746474,
+        "lift": 0.8820278404103332,
+        "lift_low": 0.27490709604594965,
+        "lift_high": 1.7782642382844833,
+        "effect_size": 0.04248664293697788,
+        "effect_size_name": "Cohen's d",
+        "test": "Welch t-test with CUPED",
+        "alpha": 0.05,
+        "variance_reduction": 8.642256895863287e-05
+      }
+    },
+    "difference_p": 0.29770298695654784
+  },
+  "unplanned_mens_minus_womens_email": {
+    "control_mean": 1.0774342819894906,
+    "treatment_mean": 1.422382926319555,
+    "n_control": 21387,
+    "n_treatment": 21307,
+    "difference": 0.34494864433006445,
+    "ci_low": 0.032188085304221015,
+    "ci_high": 0.6577092033559079,
+    "p_value": 0.03064401061140854,
+    "lift": 0.3201574797611917,
+    "lift_low": 0.026282732444126378,
+    "lift_high": 0.6981828849627505,
+    "effect_size": 0.02093053262032512,
+    "effect_size_name": "Cohen's d",
+    "test": "Welch t-test with CUPED",
+    "alpha": 0.05,
+    "variance_reduction": 0.0005939991969787783
+  },
+  "sensitivity_at_80_percent_power": {
+    "n_per_group": 21306,
+    "spend_difference": 0.3145457661706895,
+    "visit_relative_lift": 0.0801224808125531,
+    "conversion_relative_lift": 0.3908093249283593
+  }
+}
